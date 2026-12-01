@@ -60,7 +60,7 @@ Productos:
 ## Ejercicio 5 Facturas:   
 
 ![img_24.png](img_24.png)
-
+ 
 ## Ejercicio 6: Exportación y verificación:  
 
 Clientes: Filas en la hoja (8) - Registros en Odoo (5) - Diferencia y causa.
